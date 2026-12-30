@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+# Optional: run ONNX via onnxruntime instead of OpenCV cv2.dnn
+# onnxruntime>=1.17
+# Optional: read camera RAW files (.ARW, .CR2, .CR3, .NEF, .DNG, .RAF, .ORF, .RW2)
+# rawpy>=0.19
